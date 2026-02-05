@@ -2,4 +2,13 @@ version: "3"
 
 tasks:
   lint:
-    cmd:
+    desc: Run golangci-lint
+    cmd: golangci-lint run
+
+  run:
+    desc: Run the HTTP server
+    cmd: go run ./cmd/http
+
+  air:
+    desc: Run with Air (live reload + templ generate)
+    cmd: air
