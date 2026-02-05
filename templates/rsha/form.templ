@@ -1,0 +1,7 @@
+package rsha
+
+templ Form() {
+	<form>
+		<input type="hidden" name="_csrf" value={ ctx.Value("gorilla.csrf.Token").(string) }/>
+	</form>
+}
